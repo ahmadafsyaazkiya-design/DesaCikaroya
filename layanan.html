@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Publik - Desa Cikaroya</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Layanan publik Desa Cikaroya. Panduan surat keterangan, data bansos, dan kontak pelayanan.">
+  <meta name="keywords" content="Layanan Publik, SKU, Domisili, Bansos, PKH, BPNT, KIS, KIP">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Layanan Publik - Desa Cikaroya">
+  <meta property="og:description" content="Panduan layanan administrasi dan data bantuan sosial Desa Cikaroya.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item active">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN LAYANAN -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Layanan Publik & Administrasi</h2>
+      <p>Panduan lengkap persyaratan dan transparansi data penerima bantuan sosial</p>
+    </div>
+
+    <!-- Banner Jam Kerja -->
+    <div class="working-hours">
+      <i class="fa-regular fa-clock"></i> Jam Pelayanan: Senin - Jumat, 08.00 - 15.00 WIB
+    </div>
+
+    <!-- Accordion Persyaratan -->
+    <div class="accordion" style="margin-bottom: 4rem;">
+      <h3 style="text-align: center; margin-bottom: 1.5rem;">Persyaratan Pengurusan Surat</h3>
+      
+      <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+          <span>1. Surat Keterangan Usaha (SKU)</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="accordion-body">
+          <ul style="list-style: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Pengantar RT dan RW setempat.</li>
+            <li>Fotokopi Kartu Keluarga (KK).</li>
+            <li>Fotokopi KTP pemohon (tanpa mencantumkan NIK publik).</li>
+            <li>Surat pernyataan bermaterai kepemilikan usaha.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+          <span>2. Surat Keterangan Domisili</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="accordion-body">
+          <ul style="list-style: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Pengantar RT dan RW setempat.</li>
+            <li>Fotokopi Kartu Keluarga (KK) terbaru.</li>
+            <li>Fotokopi KTP pemohon.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+          <span>3. Pengantar Rekomendasi Bansos / BPJS</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="accordion-body">
+          <ul style="list-style: disc; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+            <li>Surat pengantar dari RT/RW.</li>
+            <li>Fotokopi Kartu Keluarga (KK).</li>
+            <li>Fotokopi KTP pemohon.</li>
+            <li>Surat keterangan tidak mampu (SKTM) dari desa jika diperlukan.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabel Bansos -->
+    <div>
+      <h3 style="margin-bottom: 1rem; text-align: center;">Transparansi Data Penerima Bantuan Sosial</h3>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 1.5rem;">Data rekapitulasi penerima program kesejahteraan sosial di Desa Cikaroya.</p>
+      
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Jenis Bantuan Sosial</th>
+              <th>Jumlah Penerima (KPM)</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>PKH (Program Keluarga Harapan)</td><td>382 Keluarga</td><td>Kementerian Sosial RI</td></tr>
+            <tr><td>BPNT (Bantuan Pangan Non Tunai)</td><td>850 Keluarga</td><td>Kementerian Sosial RI</td></tr>
+            <tr><td>KIS (Kartu Indonesia Sehat)</td><td>5.345 Jiwa</td><td>PBI Jaminan Kesehatan</td></tr>
+            <tr><td>KIP (Kartu Indonesia Pintar)</td><td>1.038 Siswa</td><td>Bantuan Pendidikan</td></tr>
+            <tr><td>Penanganan Stunting</td><td>100 Anak</td><td>Bantuan Gizi & Posyandu</td></tr>
+            <tr><td>Bantuan Disabilitas</td><td>1 Jiwa</td><td>Dinsos Kabupaten Cianjur</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 1rem; text-align: center;"><em>*Disclaimer: Data penerima diperbarui secara berkala sesuai verifikasi data terpadu kesejahteraan sosial (DTKS).</em></p>
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

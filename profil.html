@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Desa Cikaroya - Kec. Warungkondang, Kab. Cianjur</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Profil resmi Desa Cikaroya. Sejarah, visi misi, geografis, dan struktur pemerintahan desa.">
+  <meta name="keywords" content="Profil Desa Cikaroya, Sejarah Cikaroya, Visi Misi, Perangkat Desa, Struktur Pemerintahan">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Profil Desa Cikaroya">
+  <meta property="og:description" content="Profil resmi Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur.">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <!-- Search Bar -->
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item active">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN PROFIL -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Profil Desa Cikaroya</h2>
+      <p>Kenali lebih dekat sejarah, visi misi, letak geografis, dan struktur pemerintahan desa</p>
+    </div>
+
+    <div class="tabs-nav">
+      <button class="tab-btn active" onclick="switchTab(event, 'tab-sejarah')">Sejarah</button>
+      <button class="tab-btn" onclick="switchTab(event, 'tab-visimisi')">Visi & Misi</button>
+      <button class="tab-btn" onclick="switchTab(event, 'tab-geografis')">Geografis</button>
+      <button class="tab-btn" onclick="switchTab(event, 'tab-pemerintahan')">Pemerintahan</button>
+    </div>
+
+    <!-- Tab Sejarah -->
+    <div id="tab-sejarah" class="tab-content active">
+      <h3 style="margin-bottom: 1rem;">Sejarah & Legenda Desa Cikaroya</h3>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">Desa Cikaroya pertama kali bernama <strong>Cikahuripan</strong> (artinya: air yang bergelimpangan). Pada tahun <strong>1917</strong>, nama desa diubah menjadi <strong>Cikaroya</strong> oleh seorang tokoh pengembara bernama <strong>Raden Surya Wadana</strong> yang berasal dari Tanah Jawa. Nama <em>Cikaroya</em> diambil dari tanah kelahiran beliau, yaitu <strong>Kampung Karoya</strong>, dengan tambahan awalan <em>ci</em> (yang berarti air). Beliau menghabiskan akhir hayatnya di desa ini dan dimakamkan di wilayah Cikaroya.</p>
+      
+      <h4 style="margin-bottom: 1rem;">Silsilah Kepala Desa Cikaroya</h4>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama Kepala Desa</th>
+              <th>Periode Menjabat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Ujang Rosadi</td><td>1957 – 1977</td></tr>
+            <tr><td>2</td><td>Memed</td><td>1977 – 1987</td></tr>
+            <tr><td>3</td><td>Sunarya</td><td>1987 – 2001</td></tr>
+            <tr><td>4</td><td>Antiko</td><td>2001 – 2005</td></tr>
+            <tr><td>5</td><td>U. Bobon Sobandi</td><td>2005 – 2009</td></tr>
+            <tr><td>6</td><td>Dadah Sasmitawara</td><td>2004 – 2009 & 2009 – 2014</td></tr>
+            <tr><td>7</td><td><strong>H. Encep Mahmudin</strong></td><td><strong>2014 – Sekarang</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab Visi Misi -->
+    <div id="tab-visimisi" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Visi Desa Cikaroya</h3>
+      <blockquote style="background: var(--bg-light); border-left: 5px solid var(--primary); padding: 1.5rem; border-radius: var(--radius); font-size: 1.15rem; font-weight: 600; color: var(--primary); margin-bottom: 2rem;">
+        "Terwujudnya Desa Cikaroya yang Maju, Sejahtera, Agamis, dan Berdaya Saing Melalui Tata Kelola Pemerintahan yang Transparan dan Partisipatif."
+      </blockquote>
+      
+      <h3 style="margin-bottom: 1rem;">Misi Desa Cikaroya</h3>
+      <ol style="padding-left: 1.5rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 1rem;">
+        <li><strong>Meningkatkan kualitas pelayanan publik</strong> berbasis teknologi informasi yang mudah dan transparan.</li>
+        <li><strong>Mengembangkan potensi UMKM lokal dan sektor pertanian</strong> untuk meningkatkan perekonomian warga.</li>
+        <li><strong>Memperkuat pembinaan kepemudaan, keagamaan, dan pelestarian lingkungan hidup.</strong></li>
+      </ol>
+    </div>
+
+    <!-- Tab Geografis -->
+    <div id="tab-geografis" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Kondisi Geografis & Batas Wilayah</h3>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">Desa Cikaroya terletak di wilayah Kecamatan Warungkondang, Kabupaten Cianjur, Provinsi Jawa Barat dengan luas total wilayah mencapai <strong>267 Hektar</strong> (230 Ha sawah + 37 Ha pemukiman). Wilayah ini berada di ketinggian ±600 mdpl dengan suhu rata-rata 27–30°C.</p>
+      
+      <div style="margin-bottom: 1.5rem;">
+        <strong>Batas Wilayah Desa:</strong>
+        <ul style="list-style: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+          <li><strong>Utara:</strong> Berbatasan dengan Desa Cieunder</li>
+          <li><strong>Timur:</strong> Berbatasan dengan Desa Sukasari (Kecamatan Cilaku)</li>
+          <li><strong>Selatan:</strong> Berbatasan dengan Desa Sukamulya dan Desa Cisarandi</li>
+          <li><strong>Barat:</strong> Berbatasan dengan Desa Jambudipa</li>
+        </ul>
+      </div>
+
+      <h4 style="margin-bottom: 1rem;">Titik Koordinat Kantor Desa</h4>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">6°52'15" LS, 107°52'50" BT</p>
+      <div style="width: 100%; height: 400px; border-radius: var(--radius); overflow: hidden;">
+        <iframe src="https://maps.google.com/maps?q=-6.8708,107.8805&z=15&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <!-- Tab Pemerintahan -->
+    <div id="tab-pemerintahan" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Struktur Organisasi & Perangkat Desa Cikaroya</h3>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">Berikut adalah daftar aparatur pemerintah Desa Cikaroya yang siap melayani masyarakat:</p>
+      
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Foto</th>
+              <th>Nama Perangkat</th>
+              <th>Jabatan</th>
+              <th>No. Telepon</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><img src="images/kades.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1005/60/60'"></td>
+              <td>H. Encep Mahmudin</td>
+              <td>Kepala Desa</td>
+              <td>082120561001 <button class="copy-btn" onclick="copyText('082120561001')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><img src="images/sekdes.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1011/60/60'"></td>
+              <td>Lili Akbar</td>
+              <td>Sekretaris Desa</td>
+              <td>081770856831 <button class="copy-btn" onclick="copyText('081770856831')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><img src="images/kaur-keuangan.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1012/60/60'"></td>
+              <td>Ratni Mayasari, S.IP</td>
+              <td>Kaur Keuangan</td>
+              <td>089657783227 <button class="copy-btn" onclick="copyText('089657783227')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><img src="images/kaur-perencanaan.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1025/60/60'"></td>
+              <td>Muhammad Nadian Aldiansyah</td>
+              <td>Kaur Perencanaan</td>
+              <td>089509244144 <button class="copy-btn" onclick="copyText('089509244144')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><img src="images/kaur-tu.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1027/60/60'"></td>
+              <td>Fitri Handini</td>
+              <td>Kaur TU dan Umum</td>
+              <td>081312845488 <button class="copy-btn" onclick="copyText('081312845488')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><img src="images/kasi-kesra.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1062/60/60'"></td>
+              <td>Muhamad Alif Ramadhan</td>
+              <td>Kasi Kesejahteraan</td>
+              <td>082118369318 <button class="copy-btn" onclick="copyText('082118369318')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td><img src="images/kasi-pem.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1074/60/60'"></td>
+              <td>Angga Aditya Ramadani</td>
+              <td>Kasi Pemerintahan</td>
+              <td>085771021907 <button class="copy-btn" onclick="copyText('085771021907')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td><img src="images/kasi-pel.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/1082/60/60'"></td>
+              <td>Andhi Arisandi</td>
+              <td>Kasi Pelayanan</td>
+              <td>081323263034 <button class="copy-btn" onclick="copyText('081323263034')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td><img src="images/kadus-1.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/338/60/60'"></td>
+              <td>Neneng Riska, SE</td>
+              <td>Kepala Dusun I</td>
+              <td>082316261148 <button class="copy-btn" onclick="copyText('082316261148')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td><img src="images/kadus-2.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/342/60/60'"></td>
+              <td>Irfan Yunus</td>
+              <td>Kepala Dusun II</td>
+              <td>085947323373 <button class="copy-btn" onclick="copyText('085947323373')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td><img src="images/kadus-3.jpg" alt="Foto" style="border-radius: 50%; width: 50px; height: 50px; object-fit: cover;" loading="lazy" onerror="this.src='https://picsum.photos/id/375/60/60'"></td>
+              <td>Ari Muhamad Abdurohman, S.IP</td>
+              <td>Kepala Dusun III</td>
+              <td>085659994927 <button class="copy-btn" onclick="copyText('085659994927')" title="Salin Nomor"><i class="fa-regular fa-copy"></i></button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

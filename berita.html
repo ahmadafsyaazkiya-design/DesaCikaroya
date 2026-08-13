@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita & Kegiatan - Desa Cikaroya</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Berita dan kegiatan terbaru Desa Cikaroya. Informasi program pemerintah, kegiatan pemuda, dan pemberdayaan masyarakat.">
+  <meta name="keywords" content="Berita Cikaroya, Kegiatan Desa, Program Desa, KKN Cikaroya">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Berita & Kegiatan - Desa Cikaroya">
+  <meta property="og:description" content="Berita terbaru dari Desa Cikaroya.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item active">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN BERITA -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Berita & Kegiatan Desa</h2>
+      <p>Informasi terbaru seputar kegiatan pemerintahan dan warga Desa Cikaroya</p>
+    </div>
+
+    <!-- Daftar Berita -->
+    <div id="news-list-container">
+      <div class="news-grid">
+        <!-- Berita 1 -->
+        <div class="news-card" onclick="openNewsDetail(1)">
+          <img src="images/berita-launching.jpg" alt="Peluncuran Website" class="news-img" loading="lazy" onerror="this.src='https://picsum.photos/id/1050/400/250'">
+          <div class="news-content">
+            <span class="news-date">12 Agustus 2026</span>
+            <h3>Peluncuran Website Resmi Desa Cikaroya oleh Tim KKN 265</h3>
+            <p>Desa Cikaroya resmi memiliki website resmi yang diluncurkan oleh Tim KKN SISDAMAS Kelompok 265 UIN Sunan Gunung Djati Bandung...</p>
+          </div>
+        </div>
+        <!-- Berita 2 -->
+        <div class="news-card" onclick="openNewsDetail(2)">
+          <img src="images/berita-karangtaruna.jpg" alt="Karang Taruna" class="news-img" loading="lazy" onerror="this.src='https://picsum.photos/id/1031/400/250'">
+          <div class="news-content">
+            <span class="news-date">10 Agustus 2026</span>
+            <h3>Karang Taruna Gelar Lomba HUT RI ke-81 di Lapangan Desa</h3>
+            <p>Karang Taruna Desa Cikaroya menggelar berbagai lomba tradisional dalam rangka memperingati Hari Kemerdekaan Republik Indonesia ke-81...</p>
+          </div>
+        </div>
+        <!-- Berita 3 -->
+        <div class="news-card" onclick="openNewsDetail(3)">
+          <img src="images/berita-pkk.jpg" alt="PKK" class="news-img" loading="lazy" onerror="this.src='https://picsum.photos/id/1041/400/250'">
+          <div class="news-content">
+            <span class="news-date">05 Agustus 2026</span>
+            <h3>PKK Gelar Pelatihan Keterampilan Membuat Kerajinan Tangan</h3>
+            <p>Tim Penggerak PKK Desa Cikaroya menyelenggarakan pelatihan keterampilan membuat kerajinan tangan dari bahan daur ulang...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detail Berita -->
+    <div id="news-detail-container" style="display: none; background: var(--white); padding: 3rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+      <button onclick="closeNewsDetail()" class="btn btn-primary" style="margin-bottom: 2rem;"><i class="fa-solid fa-arrow-left"></i> Kembali ke Daftar Berita</button>
+      <span id="detail-date" class="news-date" style="font-size: 1rem;"></span>
+      <h2 id="detail-title" style="font-size: 2rem; margin-bottom: 1.5rem;"></h2>
+      <img id="detail-img" src="" alt="Detail Gambar" style="width: 100%; max-height: 450px; object-fit: cover; border-radius: var(--radius); margin-bottom: 2rem;" loading="lazy">
+      <div id="detail-body" style="color: var(--text-muted); line-height: 1.8; display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;"></div>
+      <div style="border-top: 1px solid #E2E8F0; padding-top: 1.5rem; display: flex; gap: 1rem; align-items: center;">
+        <strong>Bagikan Berita:</strong>
+        <a href="#" id="share-wa" target="_blank" class="btn" style="background:#25D366; color:white; padding: 0.5rem 1rem;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="#" id="share-fb" target="_blank" class="btn" style="background:#3b5998; color:white; padding: 0.5rem 1rem;"><i class="fa-brands fa-facebook"></i> Facebook</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

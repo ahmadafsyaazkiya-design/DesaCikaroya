@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infrastruktur & Sarana - Desa Cikaroya</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Infrastruktur Desa Cikaroya. Fasilitas pendidikan, kesehatan, tempat ibadah, olahraga, dan sanitasi.">
+  <meta name="keywords" content="Infrastruktur Cikaroya, Sekolah Cikaroya, Kesehatan Cikaroya, Masjid Cikaroya, Sanitasi">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Infrastruktur & Sarana - Desa Cikaroya">
+  <meta property="og:description" content="Fasilitas pendidikan, kesehatan, ibadah, olahraga, dan sanitasi Desa Cikaroya.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item active">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN INFRASTRUKTUR -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Infrastruktur & Sarana Desa</h2>
+      <p>Informasi fasilitas pendidikan, kesehatan, tempat ibadah, olahraga, dan sanitasi</p>
+    </div>
+
+    <div class="tabs-nav">
+      <button class="tab-btn active" onclick="switchTab(event, 'infra-pendidikan')">Pendidikan</button>
+      <button class="tab-btn" onclick="switchTab(event, 'infra-kesehatan')">Kesehatan</button>
+      <button class="tab-btn" onclick="switchTab(event, 'infra-ibadah')">Ibadah</button>
+      <button class="tab-btn" onclick="switchTab(event, 'infra-olahraga')">Olahraga</button>
+      <button class="tab-btn" onclick="switchTab(event, 'infra-sanitasi')">Sanitasi & Air</button>
+    </div>
+
+    <!-- Tab Pendidikan -->
+    <div id="infra-pendidikan" class="tab-content active">
+      <h3 style="margin-bottom: 1rem;">Fasilitas Pendidikan di Desa Cikaroya</h3>
+      <div class="table-responsive">
+        <table>
+          <thead><tr><th>Nama Sekolah</th><th>Jenjang</th><th>Alamat</th></tr></thead>
+          <tbody>
+            <tr><td>SDN 1 Warungkondang</td><td>SD</td><td>Jl. Raya Sukabumi-Cianjur RT.07 RW.01</td></tr>
+            <tr><td>SDN Karangpawitan</td><td>SD</td><td>Kp. Sorompod RT.05 RW.02</td></tr>
+            <tr><td>SDN Cikaroya</td><td>SD</td><td>Kp. Cibenda RT.01 RW.06</td></tr>
+            <tr><td>MI Assolahiyah</td><td>MI</td><td>Kp. Cipadang Kalapa RT.02 RW.04</td></tr>
+            <tr><td>SD Al-Azami</td><td>SD</td><td>Kp. Limbangan RT.05/06</td></tr>
+            <tr><td>RA Raudotululum</td><td>RA</td><td>Kp. Ciawitali RT.06 RW.02</td></tr>
+            <tr><td>TK Islam Al-Ikram</td><td>TK</td><td>Kp. Cipadang Kalapa RT.03 RW.04</td></tr>
+            <tr><td>DTA Assolahiyah</td><td>DTA</td><td>Kp. Cipadang Kalapa RT.02 RW.04</td></tr>
+            <tr><td>DTA Roudotul Ulum</td><td>DTA</td><td>Kp. Ciawitali RT.06 RW.02</td></tr>
+            <tr><td>PAUD Baugenvil</td><td>PAUD</td><td>Kp. Bojongkoneng RT.05 RW.03</td></tr>
+            <tr><td>PAUD Permata</td><td>PAUD</td><td>Kp. Limbangan RT.05 RW.06</td></tr>
+            <tr><td>PAUD Al-Asviya</td><td>PAUD</td><td>Kp. Cibenda RT.02 RW.06</td></tr>
+            <tr><td>PAUD Naura</td><td>PAUD</td><td>Kp. Sorompod RT.01 RW.02</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab Kesehatan -->
+    <div id="infra-kesehatan" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Fasilitas Kesehatan</h3>
+      <div class="table-responsive">
+        <table>
+          <thead><tr><th>Nama Fasilitas</th><th>Jenis</th><th>Alamat</th></tr></thead>
+          <tbody>
+            <tr><td>Klinik Aliyya</td><td>Klinik</td><td>Kp. Cijoho RT.01/01</td></tr>
+            <tr><td>Apotek Rara</td><td>Apotek</td><td>Kp. Bojongkoneng Rt.07/03</td></tr>
+            <tr><td>Apotek Abadi</td><td>Apotek</td><td>Kp. Warungkondang RT.02/01</td></tr>
+            <tr><td>Apotek Warungkondang</td><td>Apotek</td><td>Kp. Warungkondang RT.02/01</td></tr>
+            <tr><td>Apotek Amanah</td><td>Apotek</td><td>Kp. Warungkondang RT.03/01</td></tr>
+            <tr><td>Apotek Gelora Medika</td><td>Apotek</td><td>Kp. Warungkondang RT.02/01</td></tr>
+            <tr><td>Bidan Lulu</td><td>Bidan</td><td>Perum Asri Limbangan RT.02/07</td></tr>
+            <tr><td>Bidan Devi</td><td>Bidan</td><td>Kp. Cilaku Babakan RT.02/05</td></tr>
+            <tr><td>Bidan Ai</td><td>Bidan</td><td>Kp. Bojongkoneng Rt.07/03</td></tr>
+            <tr><td>Dokter Atang</td><td>Dokter</td><td>Kp. Warungkondang RT.02/01</td></tr>
+            <tr><td>Dokter Purwa</td><td>Dokter</td><td>Kp. Bojongkoneng Rt.01/03</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab Ibadah -->
+    <div id="infra-ibadah" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Sarana Ibadah (Masjid)</h3>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">Terdapat total <strong>73 Masjid/Mushola</strong> yang tersebar di seluruh wilayah Desa Cikaroya. Berikut beberapa di antaranya:</p>
+      <div class="table-responsive">
+        <table>
+          <thead><tr><th>No</th><th>Nama Masjid</th><th>Alamat</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>At-Taupiq</td><td>Kp. Warungkondang RT.03/01</td></tr>
+            <tr><td>2</td><td>Al-Istiqomah</td><td>Kp. Ciawitali RT.06/02</td></tr>
+            <tr><td>3</td><td>Al-Amin</td><td>Kp. Bojongkoneng RT.04/03</td></tr>
+            <tr><td>4</td><td>Al-Ikram</td><td>Kp. Cipadang Kalapa RT.03/04</td></tr>
+            <tr><td>5</td><td>Baiturohman</td><td>Kp. Cilaku Babakan RT.01/05</td></tr>
+            <tr><td>6</td><td>Al-Huda</td><td>Kp. Cibenda RT.04/06</td></tr>
+            <tr><td>7</td><td>Al-Muhajirin</td><td>Perum Asri Limbangan Rt.03/07</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab Olahraga -->
+    <div id="infra-olahraga" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Sarana Olahraga</h3>
+      <div class="table-responsive">
+        <table>
+          <thead><tr><th>Nama</th><th>Jenis</th><th>Lokasi</th></tr></thead>
+          <tbody>
+            <tr><td>Lapang Voli</td><td>Bola Voli</td><td>Kp. Cibenda RT.01/06</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab Sanitasi -->
+    <div id="infra-sanitasi" class="tab-content">
+      <h3 style="margin-bottom: 1rem;">Sanitasi & Pengguna Air Bersih</h3>
+      
+      <div style="margin-bottom: 1.5rem;">
+        <strong>Tempat Pembuangan Sementara (TPS):</strong>
+        <ul style="list-style: disc; padding-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+          <li><strong>TPS Pasar</strong> – Kp. Ciawitali RT.07/02</li>
+          <li><strong>TPS Cilaku Babakan</strong> – Kp. Cilaku Babakan RT.03/05</li>
+        </ul>
+      </div>
+
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Grafik perbandingan sumber air bersih yang digunakan oleh warga Desa Cikaroya:</p>
+      <div class="chart-container">
+        <canvas id="waterChart"></canvas>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

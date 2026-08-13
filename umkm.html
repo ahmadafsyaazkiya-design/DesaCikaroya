@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Potensi & UMKM - Desa Cikaroya</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Potensi ekonomi dan UMKM Desa Cikaroya. Katalog produk unggulan dan lembaga ekonomi desa.">
+  <meta name="keywords" content="UMKM Cikaroya, Manisan Sawargi, Mahkota Bumi, Sambel Gonje, BUMDes, Pasar Warungkondang">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Potensi & UMKM - Desa Cikaroya">
+  <meta property="og:description" content="Katalog produk UMKM dan lembaga ekonomi Desa Cikaroya.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item active">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN UMKM -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Potensi & UMKM Desa Cikaroya</h2>
+      <p>Dukung produk lokal unggulan hasil karya warga serta lembaga ekonomi desa</p>
+    </div>
+
+    <h3 style="margin-bottom: 1.5rem;">Katalog Produk Unggulan UMKM</h3>
+    <div class="umkm-grid" style="margin-bottom: 4rem;">
+      
+      <!-- Produk 1: Manisan Sawargi -->
+      <div class="card-item">
+        <img src="images/manisan-sawargi.jpg" alt="Manisan Sawargi" class="card-img" loading="lazy" onerror="this.src='https://picsum.photos/id/292/400/250'">
+        <div class="card-body">
+          <div>
+            <h3>Manisan Sawargi</h3>
+            <p>Manisan buah lokal khas Cianjur dengan cita rasa manis alami, higienis, dan diolah tanpa bahan pengawet berbahaya.</p>
+          </div>
+          <a href="https://wa.me/6282120561001?text=Halo,%20saya%20tertarik%20pesan%20Manisan%20Sawargi" target="_blank" class="btn btn-primary" style="text-align: center;"><i class="fa-brands fa-whatsapp"></i> Hubungi Penjual</a>
+        </div>
+      </div>
+
+      <!-- Produk 2: Mahkota Bumi -->
+      <div class="card-item">
+        <img src="images/mahkota-bumi.jpg" alt="Mahkota Bumi" class="card-img" loading="lazy" onerror="this.src='https://picsum.photos/id/425/400/250'">
+        <div class="card-body">
+          <div>
+            <h3>Mahkota Bumi</h3>
+            <p>Kerajinan khas Desa Cikaroya dengan bahan baku lokal berkualitas tinggi dan nilai seni yang tinggi.</p>
+          </div>
+          <a href="https://wa.me/6282120561001?text=Halo,%20saya%20tertarik%20pesan%20Mahkota%20Bumi" target="_blank" class="btn btn-primary" style="text-align: center;"><i class="fa-brands fa-whatsapp"></i> Hubungi Penjual</a>
+        </div>
+      </div>
+
+      <!-- Produk 3: Sambel Gonje -->
+      <div class="card-item">
+        <img src="images/sambel-gonje.jpg" alt="Sambel Gonje" class="card-img" loading="lazy" onerror="this.src='https://picsum.photos/id/488/400/250'">
+        <div class="card-body">
+          <div>
+            <h3>Sambel Gonje</h3>
+            <p>Sambal khas Sunda legendaris menggunakan rempah pilihan dan kecombrang segar yang menggugah selera makan.</p>
+          </div>
+          <a href="https://wa.me/6282120561001?text=Halo,%20saya%20tertarik%20pesan%20Sambel%20Gonje" target="_blank" class="btn btn-primary" style="text-align: center;"><i class="fa-brands fa-whatsapp"></i> Hubungi Penjual</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Tabel Lembaga Ekonomi -->
+    <div>
+      <h3 style="margin-bottom: 1.5rem;">Direktori Lembaga Ekonomi Desa</h3>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Nama Lembaga</th>
+              <th>Jenis</th>
+              <th>Alamat</th>
+              <th>Kontak</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background-color: #FEFCBF; font-weight: 600;">
+              <td>BUMDES SINAR HARAPAN RAKYAT</td>
+              <td>BUMDes</td>
+              <td>Jl. KH Munawar RT.02 RW.01</td>
+              <td>Agus Chandra, S.E. (081224034666)</td>
+            </tr>
+            <tr>
+              <td>Bank BPR</td>
+              <td>Bank</td>
+              <td>Jl. KH Munawar RT.03 RW.01</td>
+              <td>Wandi Risyandi</td>
+            </tr>
+            <tr>
+              <td>Bank BRI</td>
+              <td>Bank</td>
+              <td>Jl. Raya Sukabumi-Cianjur Rt.03 Rw.01</td>
+              <td>Eko Suswantoi (08256014927)</td>
+            </tr>
+            <tr>
+              <td>PASAR RAKYAT WARUNGKONDANG</td>
+              <td>Pasar</td>
+              <td>Jl. KH Munawar RT.07 RW.02</td>
+              <td>Murad Fadillah</td>
+            </tr>
+            <tr>
+              <td>KANTOR POS</td>
+              <td>Pos</td>
+              <td>Jl. KH Munawar RT.07 RW.02</td>
+              <td>Iyet Rustami</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi Kami - Desa Cikaroya</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Hubungi Pemerintah Desa Cikaroya melalui formulir kontak atau nomor WhatsApp resmi.">
+  <meta name="keywords" content="Hubungi Kami, Kontak Desa, Layanan Pengaduan, Desa Cikaroya">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Hubungi Kami - Desa Cikaroya">
+  <meta property="og:description" content="Formulir kontak dan informasi layanan Desa Cikaroya.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item active">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN KONTAK -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Hubungi Kami</h2>
+      <p>Kirim pesan, pengaduan, atau pertanyaan Anda kepada Pemerintah Desa Cikaroya</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; max-width: 900px; margin: 0 auto;">
+      
+      <!-- Kolom Kiri: Info Kontak -->
+      <div style="background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+        <h3 style="margin-bottom: 1.5rem;"><i class="fa-solid fa-address-card" style="color: var(--gold);"></i> Informasi Kontak</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;"><i class="fa-solid fa-location-dot" style="color: var(--secondary);"></i> <strong>Alamat:</strong><br>Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur</p>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;"><i class="fa-regular fa-envelope" style="color: var(--secondary);"></i> <strong>Email:</strong><br>Cikaroyaupdate@gmail.com</p>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;"><i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> <strong>WhatsApp:</strong><br>082120561001</p>
+        <p style="color: var(--text-muted);"><i class="fa-regular fa-clock" style="color: var(--secondary);"></i> <strong>Jam Kerja:</strong><br>Senin - Jumat, 08.00 - 15.00 WIB</p>
+        <a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="btn btn-primary" style="width:100%; text-align:center; margin-top: 1.5rem;"><i class="fa-brands fa-whatsapp"></i> Chat via WhatsApp</a>
+      </div>
+
+      <!-- Kolom Kanan: Form Kontak -->
+      <div style="background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+        <h3 style="margin-bottom: 1.5rem;"><i class="fa-regular fa-pen-to-square" style="color: var(--gold);"></i> Kirim Pesan</h3>
+        <form action="https://formsubmit.co/Cikaroyaupdate@gmail.com" method="POST">
+          <input type="text" name="_honey" style="display:none;">
+          <input type="hidden" name="_next" value="https://desacikaroya.id/index.html">
+          <input type="hidden" name="_captcha" value="false">
+          
+          <div style="margin-bottom: 1.5rem;">
+            <label for="nama" style="display:block; font-weight:600; margin-bottom:0.5rem;">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required style="width:100%; padding:0.75rem; border:1px solid #E2E8F0; border-radius:var(--radius); font-family:inherit;">
+          </div>
+          <div style="margin-bottom: 1.5rem;">
+            <label for="email" style="display:block; font-weight:600; margin-bottom:0.5rem;">Email</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required style="width:100%; padding:0.75rem; border:1px solid #E2E8F0; border-radius:var(--radius); font-family:inherit;">
+          </div>
+          <div style="margin-bottom: 1.5rem;">
+            <label for="pesan" style="display:block; font-weight:600; margin-bottom:0.5rem;">Pesan / Pengaduan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required style="width:100%; padding:0.75rem; border:1px solid #E2E8F0; border-radius:var(--radius); font-family:inherit; resize:vertical;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;"><i class="fa-regular fa-paper-plane"></i> Kirim Pesan</button>
+        </form>
+        <p style="font-size:0.8rem; color:var(--text-muted); margin-top:1rem; text-align:center;">Pesan Anda akan dikirim ke email resmi desa dan akan dibalas dalam 1x24 jam.</p>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

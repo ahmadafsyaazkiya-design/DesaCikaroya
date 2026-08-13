@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemberdayaan Sosial - Desa Cikaroya</title>
+  
+  <!-- SEO & Meta Tags -->
+  <meta name="description" content="Pemberdayaan masyarakat Desa Cikaroya. Karang Taruna, PKK, dan gerakan lingkungan Jumat Bersih.">
+  <meta name="keywords" content="Karang Taruna Cikaroya, PKK Cikaroya, Jumat Bersih, Pemberdayaan Desa">
+  <meta name="author" content="Pemerintah Desa Cikaroya">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Pemberdayaan Sosial - Desa Cikaroya">
+  <meta property="og:description" content="Program pemberdayaan masyarakat Desa Cikaroya.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SPINNER -->
+<div id="loading-spinner">
+  <div class="spinner"></div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <i class="fa-solid fa-landmark fa-2x" style="color: var(--gold);"></i>
+      <div>
+        <h1>Desa Cikaroya</h1>
+        <span>Kec. Warungkondang, Cianjur</span>
+      </div>
+    </a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li style="position: relative;">
+        <input type="text" id="searchInput" placeholder="Cari..." style="padding: 0.5rem 2.2rem 0.5rem 1rem; border-radius: 20px; border: none; background: var(--primary-light); color: var(--white); width: 160px; font-size: 0.85rem; transition: var(--transition);" onkeyup="searchWebsite(this.value)">
+        <i class="fa-solid fa-search" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 0.9rem;"></i>
+      </li>
+      <li><a href="index.html" class="nav-item">Beranda</a></li>
+      <li><a href="profil.html" class="nav-item">Profil Desa</a></li>
+      <li><a href="layanan.html" class="nav-item">Layanan Publik</a></li>
+      <li><a href="umkm.html" class="nav-item">Potensi & UMKM</a></li>
+      <li><a href="infrastruktur.html" class="nav-item">Infrastruktur</a></li>
+      <li><a href="pemberdayaan.html" class="nav-item active">Pemberdayaan</a></li>
+      <li><a href="berita.html" class="nav-item">Berita</a></li>
+      <li><a href="kontak.html" class="nav-item">Hubungi Kami</a></li>
+      <li><button onclick="toggleDarkMode()" style="background: none; border: none; color: var(--white); font-size: 1.2rem; cursor: pointer;" title="Mode Gelap/Terang"><i class="fa-solid fa-moon"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- KONTEN PEMBERDAYAAN -->
+<main>
+  <div class="container">
+    <div class="section-title">
+      <h2>Pemberdayaan & Kegiatan Sosial</h2>
+      <p>Karang Taruna, PKK, dan gerakan gotong royong Jumat Bersih</p>
+    </div>
+
+    <!-- Karang Taruna -->
+    <div style="background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 3rem;">
+      <h3 style="margin-bottom: 1rem; color: var(--primary);"><i class="fa-solid fa-people-group"></i> Karang Taruna Desa Cikaroya</h3>
+      <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>Ketua:</strong> Ahmad Muhidin</p>
+      <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>Sekretaris:</strong> Dedi Sumardi</p>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;"><strong>Bendahara:</strong> Ence Buldan</p>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Karang Taruna Desa Cikaroya aktif menggerakkan pemuda dalam bidang kewirausahaan sosial, olahraga, dan seni budaya. Organisasi kepemudaan ini menjadi motor penggerak setiap event peringatan hari besar nasional maupun gotong royong pembangunan desa.</p>
+      <div class="news-grid">
+        <img src="images/karang-taruna-1.jpg" alt="Karang Taruna" style="width:100%; border-radius:var(--radius); cursor:pointer; object-fit:cover; height:200px;" onclick="openLightbox(this.src)" loading="lazy" onerror="this.src='https://picsum.photos/id/1060/400/250'">
+        <img src="images/karang-taruna-2.jpg" alt="Karang Taruna 2" style="width:100%; border-radius:var(--radius); cursor:pointer; object-fit:cover; height:200px;" onclick="openLightbox(this.src)" loading="lazy" onerror="this.src='https://picsum.photos/id/1081/400/250'">
+      </div>
+    </div>
+
+    <!-- PKK -->
+    <div style="background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 3rem;">
+      <h3 style="margin-bottom: 1rem; color: var(--primary);"><i class="fa-solid fa-hand-holding-droplet"></i> Pemberdayaan Kesejahteraan Keluarga (PKK)</h3>
+      <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>Ketua:</strong> Imas Maspupah</p>
+      <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>Wakil Ketua:</strong> Neni Nuryeni</p>
+      <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>Sekretaris:</strong> Enung Syafroah</p>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;"><strong>Bendahara:</strong> Neng Riska</p>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Tim Penggerak PKK Desa Cikaroya aktif membina dasawisma, pelatihan keterampilan rumah tangga, penyuluhan kesehatan ibu dan anak, serta pengelolaan bank sampah tingkat RT/RW.</p>
+      <div class="news-grid">
+        <img src="images/pkk-1.jpg" alt="PKK 1" style="width:100%; border-radius:var(--radius); cursor:pointer; object-fit:cover; height:200px;" onclick="openLightbox(this.src)" loading="lazy" onerror="this.src='https://picsum.photos/id/334/400/250'">
+        <img src="images/pkk-2.jpg" alt="PKK 2" style="width:100%; border-radius:var(--radius); cursor:pointer; object-fit:cover; height:200px;" onclick="openLightbox(this.src)" loading="lazy" onerror="this.src='https://picsum.photos/id/365/400/250'">
+      </div>
+    </div>
+
+    <!-- Jumat Bersih -->
+    <div style="background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+      <h3 style="margin-bottom: 1rem; color: var(--primary);"><i class="fa-solid fa-broom"></i> Lingkungan Sehat & Jumat Bersih</h3>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Program rutin mingguan di mana seluruh warga bersama perangkat desa bahu-membahu membersihkan saluran air, fasilitas umum, dan penataan taman desa demi menjaga kesehatan lingkungan.</p>
+      <div class="news-grid">
+        <img src="images/jumat-bersih-1.jpg" alt="Jumat Bersih 1" style="width:100%; border-radius:var(--radius); cursor:pointer; object-fit:cover; height:200px;" onclick="openLightbox(this.src)" loading="lazy" onerror="this.src='https://picsum.photos/id/449/400/250'">
+        <img src="images/jumat-bersih-2.jpg" alt="Jumat Bersih 2" style="width:100%; border-radius:var(--radius); cursor:pointer; object-fit:cover; height:200px;" onclick="openLightbox(this.src)" loading="lazy" onerror="this.src='https://picsum.photos/id/548/400/250'">
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- WHATSAPP, FOOTER, LIGHTBOX -->
+<a href="https://wa.me/6282120561001?text=Halo%20Desa%20Cikaroya,%20saya%20ingin%20bertanya..." target="_blank" class="whatsapp-float" title="Hubungi Kami via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Kantor Desa Cikaroya</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Cilaku No.14, RT.02 RW.01, Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur, Jawa Barat</p>
+      <p><i class="fa-regular fa-envelope"></i> Cikaroyaupdate@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h3>Kontak Cepat</h3>
+      <p>Layanan Pelayanan Administrasi:</p>
+      <p>Senin - Jumat (08.00 - 15.00 WIB)</p>
+      <p>Hotline WA: 082120561001</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tautan Terkait</h3>
+      <ul>
+        <li><a href="profil.html">Profil Desa</a></li>
+        <li><a href="layanan.html">Layanan Publik</a></li>
+        <li><a href="umkm.html">Potensi UMKM</a></li>
+        <li><a href="kontak.html">Hubungi Kami</a></li>
+        <li><a href="https://cianjurkab.go.id" target="_blank">Pemkab Cianjur</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Pemerintah Desa Cikaroya, Kecamatan Warungkondang, Kabupaten Cianjur. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightboxModal" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="Zoom Image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
