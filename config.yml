@@ -1,0 +1,98 @@
+# admin/config.yml
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  # ========== BERITA ==========
+  - name: "berita"
+    label: "Berita & Kegiatan"
+    folder: "_data/berita"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Judul", name: "title", widget: "string" }
+      - { label: "Tanggal", name: "date", widget: "datetime" }
+      - { label: "Gambar", name: "img", widget: "image", required: false }
+      - { label: "Isi Berita", name: "body", widget: "markdown" }
+
+  # ========== UMKM ==========
+  - name: "umkm"
+    label: "UMKM & Produk"
+    folder: "_data/umkm"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Nama UMKM", name: "name", widget: "string" }
+      - { label: "Kategori", name: "category", widget: "string" }
+      - { label: "Deskripsi", name: "description", widget: "text" }
+      - { label: "Gambar", name: "image", widget: "image" }
+      - { label: "Nomor WhatsApp", name: "wa", widget: "string" }
+
+  # ========== PROFIL DESA ==========
+  - name: "profil"
+    label: "Profil Desa"
+    folder: "_data/profil"
+    create: false
+    fields:
+      - { label: "Sejarah", name: "sejarah", widget: "markdown" }
+      - { label: "Visi", name: "visi", widget: "text" }
+      - { label: "Misi", name: "misi", widget: "list" }
+      - { label: "Geografis", name: "geografis", widget: "markdown" }
+
+  # ========== LAYANAN PUBLIK ==========
+  - name: "layanan"
+    label: "Layanan Publik"
+    folder: "_data/layanan"
+    create: false
+    fields:
+      - { label: "SKU Persyaratan", name: "sku", widget: "list" }
+      - { label: "Domisili Persyaratan", name: "domisili", widget: "list" }
+      - { label: "Bansos Persyaratan", name: "bansos", widget: "list" }
+      - { label: "Data Bansos", name: "data_bansos", widget: "object", fields:
+          - { label: "PKH", name: "pkh", widget: "number" }
+          - { label: "BPNT", name: "bpnt", widget: "number" }
+          - { label: "KIS", name: "kis", widget: "number" }
+          - { label: "KIP", name: "kip", widget: "number" }
+          - { label: "Stunting", name: "stunting", widget: "number" }
+          - { label: "Disabilitas", name: "disabilitas", widget: "number" } }
+
+  # ========== INFRASTRUKTUR ==========
+  - name: "infrastruktur"
+    label: "Infrastruktur"
+    folder: "_data/infrastruktur"
+    create: false
+    fields:
+      - label: "Pendidikan"
+        name: "pendidikan"
+        widget: "list"
+        fields:
+          - { label: "Nama Sekolah", name: "nama", widget: "string" }
+          - { label: "Jenjang", name: "jenjang", widget: "string" }
+          - { label: "Alamat", name: "alamat", widget: "string" }
+      - label: "Kesehatan"
+        name: "kesehatan"
+        widget: "list"
+        fields:
+          - { label: "Nama Fasilitas", name: "nama", widget: "string" }
+          - { label: "Jenis", name: "jenis", widget: "string" }
+          - { label: "Alamat", name: "alamat", widget: "string" }
+      - label: "Masjid"
+        name: "masjid"
+        widget: "list"
+        fields:
+          - { label: "Nama Masjid", name: "nama", widget: "string" }
+          - { label: "Alamat", name: "alamat", widget: "string" }
+
+  # ========== PEMBERDAYAAN ==========
+  - name: "pemberdayaan"
+    label: "Pemberdayaan"
+    folder: "_data/pemberdayaan"
+    create: false
+    fields:
+      - { label: "Karang Taruna", name: "karang_taruna", widget: "markdown" }
+      - { label: "PKK", name: "pkk", widget: "markdown" }
+      - { label: "Lingkungan", name: "lingkungan", widget: "markdown" }
